@@ -1,7 +1,8 @@
 # ZOO mobile app
 
-A hybrid mobile application for a ZOO containing information about all the animals within the garden, their location, events for public, and ZOO news.
+A mobile application for Brno ZOO containing information about all the animals within the garden, their location, events for public, and ZOO news.
 <p align="center">
+<img src="https://raw.githubusercontent.com/UrbancokDavid/ZOO-App/master/icons/zoo-logo.png" alt="Zoo_logo"/>
 <img src="https://raw.githubusercontent.com/UrbancokDavid/ZOO-App/master/icons/giraffe.png" alt="Giraffe"/>
 </p>
 
