@@ -5,9 +5,9 @@ A hybrid mobile application for a ZOO containing information about all the anima
 <img src="https://raw.githubusercontent.com/UrbancokDavid/ZOO-App/master/icons/giraffe.png" alt="Giraffe"/>
 </p>
 
-This application is created in _JavaScript_ using mainly the _Ionic2_ framework, _Hapi.js_ for the app API and _Angular2_ for the frontend. The users have available information about all the animals in the ZOO, their location both in the garden and their natural habitat in the world, various pictures and sounds. There is also a list of news concerning the ZOO and also a list of events for the public to attend. All the aforementioned items have a QR code assigned which display detailed information.
+This application is created in _JavaScript_ using mainly the _Ionic2_ and _Angular2_ frameworks, and _Hapi.js_ for the app API. The users have available information about all the animals in the ZOO, their location both in the garden and their natural habitat in the world, their pictures and sounds, and a short story of every animal about their life in the ZOO. There is also a list of news concerning the ZOO and also a list of events for the public to attend. All the aforementioned items have a QR code assigned which display detailed information.
 
-The app has two versions. One designed for children and one for adults. It is also available in two languages - English and Slovak. Another feature is that most of the app functionality is also working offline.
+The app has two versions. One designed for children and one for adults. It is also available in two languages - English and Czech. Another feature is that most of the app functionality is also working offline.
 ***
 ## Contributors and their tasks
 
