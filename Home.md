@@ -1,6 +1,9 @@
 # ZOO mobile app
 
 A hybrid mobile application for a ZOO containing information about all the animals within the garden, their location, events for public, and ZOO news.
+<p align="center">
+<img src="https://raw.githubusercontent.com/UrbancokDavid/ZOO-App/master/icons/giraffe.png" alt="Giraffe"/>
+</p>
 
 This application is created in _JavaScript_ using mainly the _Ionic2_ framework, _Hapi.js_ for the app API and _Angular2_ for the frontend. The users have available information about all the animals in the ZOO, their location both in the garden and their natural habitat in the world, various pictures and sounds. There is also a list of news concerning the ZOO and also a list of events for the public to attend. All the aforementioned items have a QR code assigned which display detailed information.
 
