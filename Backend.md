@@ -3,6 +3,5 @@ The app backend and API is using the _[Hapi.js](http://hapijs.com/)_ framework w
 <p align="center">
 <a href="http://hapijs.com/" target="_blank"><img src="https://raw.githubusercontent.com/UrbancokDavid/ZOO-App/master/icons/hapi.jpg" alt="Hapi.js"/></a>
 </p>
-***
-
-_TODO: add backend info_
+## Documentation
+API documentation is available [here](http://docs.zooapp.apiary.io/).
